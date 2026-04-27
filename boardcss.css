@@ -1,0 +1,70 @@
+/* This is the style of comments for css
+
+Selector: has 3 options which are HTML tag/element, Custon class, and ID of an element.
+*/
+body{
+    background-color: rgb(77, 77, 77);
+    color: rgb(247, 74, 74);
+}
+/* This is section will only apply to the header element */
+header{
+    text-align: center;
+}
+
+
+footer{
+    text-align: center;
+    margin-right: 200px;
+}
+
+#memeImage{
+    /* Having the position set to absolute makes it to have the image move around the screen     */
+    position: absolute;
+    left: 400px;
+    top: 400px;
+    
+}
+
+       table{
+            border: 2px solid rgb(224, 170, 19);
+            border-collapse: collapse;
+        }
+
+        tr{
+            border: 2px solid rgb(224, 170, 19);
+        }
+
+        td{
+             border: 2px solid rgb(224, 170, 19);
+            padding: 12px;
+            color: rgb(89, 255, 191);
+        }
+        th{
+            color: rgb(138, 248, 211);
+            border: 2px solid rgb(224, 170, 19);
+        }
+        tr:nth-child(even){
+            background-color: rgb(70, 82, 92);
+        }
+        tr:hover{
+            color: bisque;
+            background-color: rgb(112, 108, 103);
+        }
+
+        /* Menu styles */
+
+        a{
+            text-decoration: none;
+            color: white;
+            font-size: x-large;
+            padding: 5px 12px;
+            border: 2px solid red;
+            border-radius: 20px;
+        }
+        a:hover{
+            background-color: rgba(0, 0, 0, 0.527);
+        }
+
+        main{
+            color: azure;
+        }

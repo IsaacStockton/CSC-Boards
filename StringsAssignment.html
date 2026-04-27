@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Validation Page</title>
+    <link rel="stylesheet" href="stringmain.css">
+</head>
+<body>
+        <header>
+            <h1>Input Validation</h1>
+        </header>
+               <!-- Here is my menu for my other pages will be located at -->
+        <nav>
+            <a href="html practice 2.html">Index</a>
+            <a href="StringsAssignment.html">Input Validation</a>
+            <a href="Palindrome Assignment.html">Palindrome & Sound</a>
+            <a href="DungeonMaker.html">Bring it All Together</a>
+            <a href="DungeonDifficultyTable.html">Tables</a>
+            <a href="Boards.html">Boards</a>
+        </nav>
+
+        <Main>
+            <!-- This div will show a message to the user about their input -->
+            <div id="divMessage"></div>
+            <form>
+                <!-- adding a div tag around lables ands inputs combos, makes it so that they are on the same line together
+                 Labels and inputs are considered inline elements, while divs are block elements -->
+                <div>
+                    <!-- The input to add a Fist name -->
+                     <lable for="txtFisrtName">First Name: </lable>
+                     <input type="text" id="txtFirstName">
+                </div>
+
+                <div>
+                     <!-- The input to add a last name -->
+                     <lable for="txtLastName">Last Name: </lable>
+                     <input type="text" id="txtLastName">
+                </div>
+
+                <div>
+                    <label for="txtZip"> Zip Code:</label>
+                    <input type="text" id="txtZip">
+                </div>
+                <!-- Make sure to set the type to button so the clicking doesn't submit the form -->
+                <button type="button" onclick="validate();">Enter</button>
+            </form>
+        </Main>
+
+        <script src="stringScripts.js"></script>
+    
+</body>
+</html>

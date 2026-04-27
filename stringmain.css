@@ -1,0 +1,48 @@
+/* This is the style of comments for css
+
+Selector: has 3 options which are HTML tag/element, Custon class, and ID of an element.
+*/
+body{
+    background-color: rgb(77, 77, 77);
+    color: rgb(132, 240, 234);
+}
+/* This is section will only apply to the header element */
+header{
+    text-align: center;
+}
+
+main{
+    height: 600px;
+    width: 200px;
+    float: left;
+    padding: 5px;
+    line-height: 30px;
+}
+
+footer{
+    text-align: center;
+    margin-right: 200px;
+}
+
+#memeImage{
+    margin-right: 200px;
+    
+}
+main{
+    color: rgb(247, 189, 0);
+}
+form{
+    color: rgb(255, 85, 198);
+}
+
+ nav a{
+            text-decoration: none;
+            color: white;
+            font-size: x-large;
+            padding: 5px 12px;
+            border: 2px solid red;
+            border-radius: 20px;
+        }
+        a:hover{
+            background-color: rgba(0, 0, 0, 0.527);
+        }

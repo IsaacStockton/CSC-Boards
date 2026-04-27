@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palindrome CheckPoint</title>
+
+      <!-- My CSS link -->
+     <link rel="stylesheet" href="main.css">
+
+</head>
+<body>
+    <header>
+               <!-- Here is my menu for my other pages will be located at -->
+        <nav>
+            <a href="html practice 2.html">Index</a>
+            <a href="StringsAssignment.html">Input Validation</a>
+            <a href="Palindrome Assignment.html">Palindrome & Sound</a>
+            <a href="DungeonMaker.html">Bring it All Together</a>
+            <a href="DungeonDifficultyTable.html">Tables</a>
+            <a href="Boards.html">Boards</a>
+        </nav>
+        <h1>Palindrome CheckPoint</h1>
+    </header>
+    <main>
+        <form onsubmit="checkPalin(event);">
+            <!-- This label explains to the user what info is needed from them -->
+            <label for="txtWord">You must enter a phrase or word</label>
+            <!-- The text box for the user to use to type there word -->
+            <input type="text" id="txtWord">
+            <!-- The button that the user will press after typing their word -->
+            <input type="submit" value="Check Word">
+        </form>
+
+        <!-- This div will hold the result of the palindrome check  -->
+        <div id="divMessage"></div>
+
+        <!-- This is where we will ad an audio element -->
+        <div id="divAudio"> </div>
+
+            <!-- This button will add an audio element to the div -->
+        <button id="btnAddAudio" onclick="addAudio();">Add Audio</button>
+
+        <!-- These 2 button will handle to audio -->
+        <button id="btnPlayAudio" onclick="playAudio();" hidden>Play</button>
+        <button id="btnPauseAudio" onclick="pauseAudio();" hidden>Pause</button>
+
+    </main>
+
+    <script src="Scripts.js"></script>
+
+</body>
+</html>

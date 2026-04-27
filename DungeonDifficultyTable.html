@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dungeon difficulty</title>
+    <link rel="stylesheet" href="main.css"> 
+
+</head>
+<body>
+    <header>
+       <!-- Here is my menu for my other pages will be located at -->
+        <nav>
+            <a href="html practice 2.html">Index</a>
+            <a href="StringsAssignment.html">Input Validation</a>
+            <a href="Palindrome Assignment.html">Palindrome & Sound</a>
+            <a href="DungeonMaker.html">Bring it All Together</a>
+            <a href="DungeonDifficultyTable.html">Tables</a>
+            <a href="Boards.html">Boards</a>
+        </nav>
+
+        <h1>Different Dungeon types to add to your dungeon</h1>
+    </header>
+
+    <main>
+        <!-- This is a specific ID to allow me to add data to it through JavaScript -->
+        <table id="tblData">
+            <!-- This table will allow user to see different dungeon types and add which one's to there own custom dungeon to explore. -->
+            <tr>
+                <!-- These are the different types of biomes that users can add when making a dungeon -->
+                <th>Dungeon Types</th>
+                <!-- This is the amount of floors that each type will add to the complete dungeon -->
+                <th>Floor count</th>
+                <!-- Each type come with there own difficulty -->
+                <th>Difficulty</th>
+                <!-- These are the different types of threats that user will run into in each type. These can include different types of monster, traps, bosses, and how many. -->
+                <th>Threats</th>
+                <!-- This tells the user the kind of loot and gear they may be able to find. -->
+                <th>Rewards</th>
+                <!-- These are the different quest that the user can do for that type of dungeon biome. -->
+                <th>Quest</th>
+            </tr>
+        </table>
+    </main>
+
+    <script src="table.js"></script>
+</body>
+</html>
